@@ -81,6 +81,6 @@ E20-VRT | Craer Page con datos vacios | Crear page | Jaime Alonso
 |Mayor presición a nivel pixel|Mayor configuracion para hacer los datos visibles.|
 |Ligero y con pocas dependencias|Carece de interfaz visual.|
 |Ideal para comparar grandes volumnes de imagenes|No hace deteccion de diferencias perceptuales, se centra en diferencias pixel a pixel|
-|Diseñado para alto rendimiento||
+|Diseñado para alto rendimiento| No tiene un generador de reportes incluido cosa que librerias como BackstopJS si tienen |
 
 
