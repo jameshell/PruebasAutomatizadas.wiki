@@ -49,16 +49,16 @@ E20 | Craer Page con datos vacios | Jaime Alonso
 
 ID | Escenarios | Funcionalidad | Responsable
 -- | -- | -- | --
-E1 | Crear Post con datos validos | Crear post | Camila Guayara
-E2 | Editar Post y verificar | Editar post | Camila Guayara
-E5 | Craer Post con datos vacios | Crear post | Camila Guayara
-E6 | Crear Tag con datos validos | Crear tag | Juan Pablo Osorio
-E10 | Editar Tag | Editar tag | Juan Pablo Osorio
-E11 | Crear Miembro | Crear miembro | Carlos Bayona
-E13 | Editar Miembro con datos validos | Editar Miembro | Carlos Bayona
-E16 | Crear Page con datos validos | Crear page | Jaime Alonso
-E17 | Editar Page | Editar Page | Jaime Alonso
-E20 | Craer Page con datos vacios | Crear page | Jaime Alonso
+E1-VRT | Crear Post con datos validos | Crear post | Camila Guayara
+E2-VRT | Editar Post y verificar | Editar post | Camila Guayara
+E5-VRT | Craer Post con datos vacios | Crear post | Camila Guayara
+E6-VRT | Crear Tag con datos validos | Crear tag | Juan Pablo Osorio
+E10-VRT | Editar Tag | Editar tag | Juan Pablo Osorio
+E11-VRT | Crear Miembro | Crear miembro | Carlos Bayona
+E13-VRT | Editar Miembro con datos validos | Editar Miembro | Carlos Bayona
+E16-VRT | Crear Page con datos validos | Crear page | Jaime Alonso
+E17-VRT | Editar Page | Editar Page | Jaime Alonso
+E20-VRT | Craer Page con datos vacios | Crear page | Jaime Alonso
 
 ### Pros y contras de las dos herramientas utilizadas
 
