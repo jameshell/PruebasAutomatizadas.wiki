@@ -6,7 +6,7 @@ Estrategia 1: https://docs.google.com/document/d/1cUMsxRqUVDwOWG_BrSSb0CkEaA7qCK
 
 Estrategia 2: https://docs.google.com/document/d/18I1EzrOxun-VsQAiPzIOu4ZkwG8MFukF13Y7hS-Ds9Q/edit?tab=t.0
 
-Enlace al video: 
+Enlace al video: https://youtu.be/dU72LHuJpVY
 
 Enlace a incidencias reportadas: https://github.com/jameshell/PruebasAutomatizadas/issues
 
