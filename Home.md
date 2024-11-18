@@ -43,9 +43,9 @@ E20 | Craer Page con datos vacios | Crear page | Jaime Alonso
 
 | **Pros**                                     | **Contras**                                                        |
 |----------------------------------------------|--------------------------------------------------------------------|
-|||
-|||
-|||
-| ||
-| |  |
+|Mayor presición a nivel pixel|Mayor configuracion para hacer los datos visibles.|
+|Ligero y con pocas dependencias|Carece de interfaz visual.|
+|Ideal para comparar grandes volumnes de imagenes|No hace deteccion de diferencias perceptuales, se centra en diferencias pixel a pixel|
+|Diseñado para alto rendimiento||
+
 
