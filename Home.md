@@ -1,5 +1,13 @@
 ### ENTREGA SEMANA 6 ‐ GRUPO 18
 
+Enlace a documentos
+
+Estrategia 1: https://docs.google.com/document/d/1cUMsxRqUVDwOWG_BrSSb0CkEaA7qCK_0Ge8xX0Ks2rU/edit?tab=t.0
+
+Estrategia 2: https://docs.google.com/document/d/18I1EzrOxun-VsQAiPzIOu4ZkwG8MFukF13Y7hS-Ds9Q/edit?tab=t.0
+
+Enlace al video: 
+
 ### Funcinalidades a probar
 * Crear post
 * Editar Post
