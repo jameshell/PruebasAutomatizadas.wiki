@@ -8,6 +8,8 @@ Estrategia 2: https://docs.google.com/document/d/18I1EzrOxun-VsQAiPzIOu4ZkwG8MFu
 
 Enlace al video: 
 
+Enlace a incidencias reportadas: https://github.com/jameshell/PruebasAutomatizadas/issues
+
 ### Funcinalidades a probar
 * Crear post
 * Editar Post
